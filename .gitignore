@@ -1,0 +1,14 @@
+# Arquivos compilados do Java
+*.class
+
+# Pasta de saída do compilador
+bin/
+
+# Configurações do VS Code
+.vscode/
+
+# Arquivos temporários
+*.log
+
+# Configurações do sistema
+.DS_Store
