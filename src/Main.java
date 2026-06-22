@@ -1,6 +1,14 @@
+package src;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
+
+import src.model.Aluno;
+import src.model.Treino;
+import src.model.Exercicio;
+import src.service.AnaliseAcademia;
+
 
 
 public class Main {
